@@ -29,3 +29,8 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 28,Where did you end up at your date on?,wh_inverted,V,audio/item28_wh_inverted.wav,2.275
 29,Was he thinking about jobs in his room?,aux,G,audio/item29_aux.wav,2.6
 30,Did she get up during the night to no good?,aux_fronted,G,audio/item30_aux_fronted.wav,2.55
+31,Did she complain about work at her salary?,aux_fronted_inverted,,audio/item31_aux_fronted_inverted.wav,2.825
+32,Did they agree in a price on the meeting?,aux_inverted,,audio/item32_aux_inverted.wav,2.55
+33,Who was she staring at through the window?,wh,,audio/item33_wh.wav,2.525
+34,What did he object at the hearing to?,wh_fronted,,audio/item34_wh_fronted.wav,2.35
+35,Who did the director disagree with the budget about?,wh_fronted_inverted,,audio/item35_wh_fronted_inverted.wav,3.4
