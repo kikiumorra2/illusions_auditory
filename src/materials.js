@@ -50,7 +50,7 @@ function isBlank(value) {
 }
 
 /** Convert a CSV row into the trial object consumed by <MotrTrial>. */
-function toTrial(row, phase) {
+function toTrial(row, phase, sentenceType) {
   return {
     item_id: String(row.item_id),
     condition_id: String(row.condition_id),
@@ -79,9 +79,9 @@ export function buildMainTrials(listId) {
     (r) => toTrial(r, "main", "experimental")
   );
 
-  const fillers = fillerRows.map(
-    (r) => toTrial(r, "main", "filler")
-  );
+  const fillers = _.shuffle(fillerRows)
+    .slice(0, config.nFillers)
+    .map((r) => toTrial(r, "main", "filler"));
 
   const leading = fillers.splice(0, config.nLeadingFillers);
 
