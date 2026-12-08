@@ -496,16 +496,12 @@
       if (to < this.duration) {
       
         const startingNewPass = !this.passActive;
-        const wasPlaying = this.wasPlayingBeforeSeek;
       
         audio.play()
           .then(() => {
             this.isPlaying = true;
       
-            // Record a new playback start if audio was stopped
-            if (!wasPlaying) {
-              this.playCount += 1;
-            }
+      
       
             // Initialize a new listening pass if needed
             if (startingNewPass) {
