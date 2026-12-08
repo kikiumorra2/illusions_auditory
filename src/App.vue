@@ -211,11 +211,6 @@
         A sentence can be grammatically correct even if it describes something strange or impossible.
       </p>
     
-      <p>
-        <b>1</b> = Not at all grammatical<br>
-        <b>7</b> = Completely grammatical
-      </p>
-    
       <h3>Question 2: Plausibility</h3>
     
       <p>
@@ -223,10 +218,7 @@
         Focus only on whether the situation is realistic or understandable, not on whether the sentence is grammatically correct.
       </p>
     
-      <p>
-        <b>1</b> = Makes no sense at all<br>
-        <b>7</b> = Makes complete sense
-      </p>
+    
      <p>
         For example, "The purple elephant sings in the kitchen" describes an implausible situation,
         even though the sentence is grammatically correct.
@@ -255,9 +247,6 @@
         to continue to the next sentence.
       </p>
 
-      <p>
-        We will start with a few practice sentences.
-      </p>
       <p v-if="practiceTrials.length">We will start with a few practice sentences.</p>
     </InstructionScreen>
 
