@@ -194,7 +194,7 @@
         
         In this study, you will listen to some sentences. <b>Feel free to go back and re-listen to any part of the sentence</b> by dragging the audio player. 
         Take as much time as you need on any sentence — there is no rush! 
-        When you are done listening, click the <b>Done Reading</b> button.
+        When you are done listening, click the <b>Done Listening</b> button.
       </p>
 
       
