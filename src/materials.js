@@ -70,24 +70,126 @@ export function buildPracticeTrials() {
     .map((r) => toTrial(r, "practice", "practice"));
 }
 
+// Shuffle experimental items without repeating consecutive conditions
+function shuffleWithConditionConstraint(items) {
+  if (items.length === 0) return [];
+
+  // Group experimental items by condition
+  const groups = _.groupBy(items, "condition_id");
+
+  // Shuffle items within each condition
+  Object.keys(groups).forEach((condition) => {
+    groups[condition] = _.shuffle(groups[condition]);
+  });
+
+  // Check whether a valid arrangement is possible
+  const largestGroup = Math.max(
+    ...Object.values(groups).map((rows) => rows.length)
+  );
+
+  if (largestGroup > Math.ceil(items.length / 2)) {
+    throw new Error(
+      "Impossible to arrange experimental trials without repeating a condition."
+    );
+  }
+
+  const result = [];
+  let previousCondition = null;
+
+  while (result.length < items.length) {
+
+    // Exclude the previous experimental condition
+    const candidates = Object.keys(groups).filter(
+      (condition) =>
+        groups[condition].length > 0 &&
+        condition !== previousCondition
+    );
+
+    if (candidates.length === 0) {
+      throw new Error(
+        "Could not arrange without repeating a condition."
+      );
+    }
+
+    // Prioritize conditions with the most remaining items
+    const largestRemaining = Math.max(
+      ...candidates.map((condition) => groups[condition].length)
+    );
+
+    const largestCandidates = candidates.filter(
+      (condition) =>
+        groups[condition].length === largestRemaining
+    );
+
+    // Randomly choose among equally sized conditions
+    const chosenCondition = _.sample(largestCandidates);
+
+    result.push(groups[chosenCondition].pop());
+
+    previousCondition = chosenCondition;
+  }
+
+  return result;
+}
+
+// Randomly insert fillers while preserving experimental order
+function interleaveFillers(items, fillers) {
+  const result = [...items];
+  const shuffledFillers = _.shuffle(fillers);
+
+  shuffledFillers.forEach((filler) => {
+    const randomIndex = Math.floor(
+      Math.random() * (result.length + 1)
+    );
+
+    result.splice(randomIndex, 0, filler);
+  });
+
+  return result;
+}
+
 /**
  * Main trials for a list: leading fillers first (unshuffled), then the critical items
  * mixed with the remaining fillers (shuffled if config.shuffleTrials).
  */
 export function buildMainTrials(listId) {
+
+  // Load and label experimental items
   const items = lists[listId].map(
     (r) => toTrial(r, "main", "experimental")
   );
 
+  // Randomly select and label fillers
   const fillers = _.shuffle(fillerRows)
     .slice(0, config.nFillers)
     .map((r) => toTrial(r, "main", "filler"));
 
+  // Reserve leading fillers
   const leading = fillers.splice(0, config.nLeadingFillers);
 
-  let rest = items.concat(fillers);
+  // Shuffle experimental items with condition constraint
+  const shuffledItems = shuffleWithConditionConstraint(items);
 
-  if (config.shuffleTrials) rest = _.shuffle(rest);
+  // Randomly interleave remaining fillers
+  const rest = interleaveFillers(shuffledItems, fillers);
 
-  return leading.concat(rest);
+  // Combine leading fillers with remaining trials
+  const mainTrials = leading.concat(rest);
+
+  // Debugging information
+  console.log("Selected list:", listId);
+  console.log("Experimental items:", items.length);
+  console.log("Fillers:", leading.length + fillers.length);
+  console.log("Total main trials:", mainTrials.length);
+
+  console.table(
+    mainTrials.map((trial) => ({
+      item_id: trial.item_id,
+      condition_id: trial.condition_id,
+      sentenceType: trial.sentenceType,
+      text: trial.text
+    }))
+  );
+
+  return mainTrials;
 }
