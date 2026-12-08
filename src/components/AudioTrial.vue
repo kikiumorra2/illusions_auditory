@@ -492,17 +492,33 @@
       this.seekFrom = null;
       this.seekPreview = to;
     
-      // Resume automatically if it was playing before the seek
-      if (this.wasPlayingBeforeSeek) {
+      // Automatically play after seeking
+      if (to < this.duration) {
+      
+        const startingNewPass = !this.passActive;
+        const wasPlaying = this.wasPlayingBeforeSeek;
+      
         audio.play()
           .then(() => {
             this.isPlaying = true;
+      
+            // Record a new playback start if audio was stopped
+            if (!wasPlaying) {
+              this.playCount += 1;
+            }
+      
+            // Initialize a new listening pass if needed
+            if (startingNewPass) {
+              this.passActive = true;
+              this.passStartedAtBeginning = to <= 0.05;
+              this.passHadForwardSeek = false;
+            }
           })
           .catch((error) => {
             console.error("Could not resume audio:", error);
           });
       }
-    
+      
       this.wasPlayingBeforeSeek = false;
     },
     
