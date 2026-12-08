@@ -203,24 +203,39 @@
         After listening to each sentence, you will be asked two questions about it.
       </p>
       
+      <h3>Question 1: Grammatical correctness</h3>
+    
       <p>
-        <b>Question 1: Grammatical correctness</b><br>
         How grammatically correct does the sentence sound in English?
         Focus only on grammar, not on whether the sentence makes sense.
         A sentence can be grammatically correct even if it describes something strange or impossible.
       </p>
-      
+    
       <p>
-        <b>Question 2: Plausabilty</b><br>
+        <b>1</b> = Not at all grammatical<br>
+        <b>7</b> = Completely grammatical
+      </p>
+    
+      <h3>Question 2: Plausibility</h3>
+    
+      <p>
         How likely is the situation described in the sentence to happen in real life?
         Focus only on whether the situation is realistic or understandable, not on whether the sentence is grammatically correct.
       </p>
-
+    
       <p>
+        <b>1</b> = Makes no sense at all<br>
+        <b>7</b> = Makes complete sense
+      </p>
+     <p>
         For example, "The purple elephant sings in the kitchen" describes an implausible situation,
         even though the sentence is grammatically correct.
+      </p>
+      <p>
         In contrast, "The students walks to school" describes a plausible situation,
         even though the sentence is grammatically incorrect.
+      </p>
+      <p>
         Finally, "The spoon on under purple bent" is both grammatically incorrect and the situation
         it describes is unclear/implausible.
       </p>
@@ -229,9 +244,19 @@
         <b>Remember:</b> The two ratings are separate.
         A sentence can be grammatically correct but implausible, or grammatically incorrect but plausible.
       </p>
+     
+      <p>
+        Please use your own judgment when answering each question.
+        There are no right or wrong answers.
+      </p>
+
+       <p>
+        After answering both questions, click <b>Next</b>
+        to continue to the next sentence.
+      </p>
 
       <p>
-        Indicate your answers by clicking the appropriate option, then click <b>Next</b>.
+        We will start with a few practice sentences.
       </p>
       <p v-if="practiceTrials.length">We will start with a few practice sentences.</p>
     </InstructionScreen>
