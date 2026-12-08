@@ -83,6 +83,7 @@
               v-model.number="grammarRating"
               type="radio"
               :value="n"
+              @change="recordGrammarResponse"
             >
             {{ n }}
           </label>
@@ -109,6 +110,7 @@
               v-model.number="meaningRating"
               type="radio"
               :value="n"
+              @change="recordMeaningResponse"
             >
             {{ n }}
           </label>
@@ -171,6 +173,13 @@
       // Timing
       trialStart: Date.now(),
       doneListeningTime: null,
+
+      //rating response times
+      ratingStart: null,
+      grammarResponseTime: null, //initial response time
+      meaningResponseTime: null,
+      grammarFinalResponseTime: null, //final response time
+      meaningFinalResponseTime: null,
   
       // Audio position
       duration: 0,
@@ -244,6 +253,43 @@
       this.isPlaying = false;
       this.doneListeningTime = Date.now() - this.trialStart;
       this.doneListening = true;
+
+      // Start timing the rating questions once rendered
+      this.$nextTick(() => {
+        this.ratingStart = performance.now();
+      });
+    },
+
+    recordGrammarResponse() {
+      if (this.ratingStart === null) return;
+    
+      const rt = Math.round(
+        performance.now() - this.ratingStart
+      );
+    
+      // Record first response
+      if (this.grammarResponseTime === null) {
+        this.grammarResponseTime = rt;
+      }
+    
+      // Record most recent response
+      this.grammarFinalResponseTime = rt;
+    },
+    
+    recordMeaningResponse() {
+      if (this.ratingStart === null) return;
+    
+      const rt = Math.round(
+        performance.now() - this.ratingStart
+      );
+    
+      // Record first response
+      if (this.meaningResponseTime === null) {
+        this.meaningResponseTime = rt;
+      }
+    
+      // Record most recent response
+      this.meaningFinalResponseTime = rt;
     },
     
    
@@ -292,6 +338,14 @@
         // Ratings
         grammarRating: this.grammarRating,
         meaningRating: this.meaningRating,
+        
+        // First rating response times
+        grammarResponseTime: this.grammarResponseTime,
+        meaningResponseTime: this.meaningResponseTime,
+        
+        // Final rating response times
+        grammarFinalResponseTime: this.grammarFinalResponseTime,
+        meaningFinalResponseTime: this.meaningFinalResponseTime,
     
         // Listening behavior
         playCount: this.playCount,
@@ -313,6 +367,9 @@
         // Timing
         doneListeningTime: this.doneListeningTime,
         trialTime: Date.now() - this.trialStart,
+
+        //audio duration time
+        audioDuration: Math.round(this.duration * 1000),
       };
     
       // Helpful while testing
