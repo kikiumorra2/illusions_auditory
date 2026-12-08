@@ -57,13 +57,17 @@ function toTrial(row, phase) {
     text: String(row.text).trim(),
     audio_file: row.audio_file,
     phase, // "practice" | "main"
+    sentenceType, //practice vs filler vs exp type of sentence
     row, // the full original CSV row, in case you need extra columns
+    
   };
 }
 
 /** Practice trials, in file order. */
 export function buildPracticeTrials() {
-  return practiceRows.slice(0, config.nPractice).map((r) => toTrial(r, "practice"));
+  return practiceRows
+    .slice(0, config.nPractice)
+    .map((r) => toTrial(r, "practice", "practice"));
 }
 
 /**
@@ -71,22 +75,19 @@ export function buildPracticeTrials() {
  * mixed with the remaining fillers (shuffled if config.shuffleTrials).
  */
 export function buildMainTrials(listId) {
-    const items = lists[listId].map((r) => toTrial(r, "main"));
+  const items = lists[listId].map(
+    (r) => toTrial(r, "main", "experimental")
+  );
 
-    // Randomly select the requested number of fillers
-    const fillers = _.shuffle(fillerRows)
-        .slice(0, config.nFillers)
-        .map((r) => toTrial(r, "main"));
+  const fillers = fillerRows.map(
+    (r) => toTrial(r, "main", "filler")
+  );
 
-    // Put some fillers at the beginning
-    const leading = fillers.splice(0, config.nLeadingFillers);
+  const leading = fillers.splice(0, config.nLeadingFillers);
 
-    // Combine the remaining trials
-    let rest = items.concat(fillers);
+  let rest = items.concat(fillers);
 
-    if (config.shuffleTrials) {
-        rest = _.shuffle(rest);
-    }
+  if (config.shuffleTrials) rest = _.shuffle(rest);
 
-    return leading.concat(rest);
+  return leading.concat(rest);
 }
