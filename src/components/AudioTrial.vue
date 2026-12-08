@@ -331,6 +331,7 @@
         TrialId: this.index,
         TrialType: "audio_trial",
         Phase: this.trial.phase,
+        SentenceType: this.trial.sentenceType,
     
         TrialText: this.trial.text,
         AudioFile: this.trial.audio_file,
