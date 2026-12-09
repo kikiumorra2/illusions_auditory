@@ -1,4 +1,5 @@
 item_id,text,condition_id,grammaticality,audio_file,duration
+filler_01,Which artist painted the mural near the station?,wh_question,G,audio/itemfiller_01_wh_question.wav,3.025
 filler_02,Why did the children leave their bicycles outside?,wh_question,G,audio/itemfiller_02_wh_question.wav,3.3
 filler_03,Where will your neighbors celebrate their anniversary tomorrow?,wh_question,G,audio/itemfiller_03_wh_question.wav,3.775
 filler_04,How many students submitted the assignment before noon?,wh_question,G,audio/itemfiller_04_wh_question.wav,3.45
@@ -27,8 +28,9 @@ filler_26,"If the weather improves, we can leave tomorrow.",conditional,G,audio/
 filler_27,"Because the elevator broke, everyone took the stairs.",causal_clause,G,audio/itemfiller_27_causal_clause.wav,3.55
 filler_28,Either the manager or the assistant will respond.,coordination,G,audio/itemfiller_28_coordination.wav,3.4
 filler_29,There are several interesting exhibits in the gallery.,existential,G,audio/itemfiller_29_existential.wav,3.25
+filler_30,"After the meeting, the director called everyone back.",fronted_adverbial,G,audio/itemfiller_30_fronted_adverbial.wav,3.45
 filler_31,Why does the students arrive so early today?,subject_verb_agreement,V,audio/itemfiller_31_subject_verb_agreement.wav,2.925
-filler_32,Where do the new librarian keep those records?,subject_verb_agreement,V,audio/itemfiller_32_subject_verb_agreement.wav,2.95
+filler_32,Where does the new librarians keep those records?,subject_verb_agreement,V,audio/itemfiller_32_subject_verb_agreement.wav,3.075
 filler_33,What makes the young athletes runs so quickly?,verb_form,V,audio/itemfiller_33_verb_form.wav,2.925
 filler_34,Which teacher have the keys to this classroom?,subject_verb_agreement,V,audio/itemfiller_34_subject_verb_agreement.wav,2.8
 filler_35,When do your brother usually finish his homework?,subject_verb_agreement,V,audio/itemfiller_35_subject_verb_agreement.wav,2.875
@@ -36,14 +38,17 @@ filler_36,Did the mechanic repaired the engine yesterday afternoon?,double_past_
 filler_37,Has the director approve the final budget already?,past_participle,V,audio/itemfiller_37_past_participle.wav,3.55
 filler_38,Will the passengers arrives before the train departs?,modal_verb_form,V,audio/itemfiller_38_modal_verb_form.wav,3.175
 filler_39,Can the little girl sings that song again?,modal_verb_form,V,audio/itemfiller_39_modal_verb_form.wav,2.675
+filler_40,Was the paintings displayed in the main hall?,subject_verb_agreement,V,audio/itemfiller_40_subject_verb_agreement.wav,2.825
 filler_41,The friendly dogs barks loudly every single morning.,subject_verb_agreement,V,audio/itemfiller_41_subject_verb_agreement.wav,3.675
 filler_42,My younger cousins enjoys playing games after school.,subject_verb_agreement,V,audio/itemfiller_42_subject_verb_agreement.wav,3.675
 filler_43,The famous actor were interviewed on television yesterday.,subject_verb_agreement,V,audio/itemfiller_43_subject_verb_agreement.wav,3.825
-filler_45,The children was excited about their upcoming trip.,subject_verb_agreement,V,audio/itemfiller_45_subject_verb_agreement.wav,3.375
+filler_44,One things he hated was the lying.,noun_number,V,audio/itemfiller_44_noun_number.wav,2.5
+filler_45,There were many part of the lecture she did not understand.,noun_number,V,audio/itemfiller_45_noun_number.wav,3.6
 filler_46,The researcher did not understood the surprising results.,auxiliary_verb_form,V,audio/itemfiller_46_auxiliary_verb_form.wav,3.625
 filler_47,The instructor can explains the complicated procedure later.,modal_verb_form,V,audio/itemfiller_47_modal_verb_form.wav,4.1
-filler_48,She has wrote three letters to her grandparents.,past_participle,V,audio/itemfiller_48_past_participle.wav,2.925
-filler_49,They had ate dinner before the guests arrived.,past_participle,V,audio/itemfiller_49_past_participle.wav,2.95
+filler_48,"Since the she woke up, she has be tired.",past_participle,V,audio/itemfiller_48_past_participle.wav,2.725
+filler_49,They had eaten dinner before the guests arrives.,subject_verb_agreement,V,audio/itemfiller_49_subject_verb_agreement.wav,2.9
+filler_50,The gardener planted several flower near the entrance.,noun_number,V,audio/itemfiller_50_noun_number.wav,3.35
 filler_51,Those old bicycle were abandoned behind the building.,noun_number,V,audio/itemfiller_51_noun_number.wav,3.675
 filler_52,This expensive computers requires regular maintenance and repairs.,determiner_number,V,audio/itemfiller_52_determiner_number.wav,4.8
 filler_53,There is many tourists waiting outside the museum.,existential_agreement,V,audio/itemfiller_53_existential_agreement.wav,3.225
