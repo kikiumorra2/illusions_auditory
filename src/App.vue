@@ -192,7 +192,8 @@
     <InstructionScreen title="Instructions">
       <p>
         
-        In this study, you will listen to some sentences. <b>Feel free to go back and re-listen to any part of the sentence</b> by dragging the audio player. 
+        In this study, you will listen to some sentences, so please make sure you're in a quiet enough environment to be able to hear them. 
+        <b>Feel free to go back and re-listen to any part of the sentence</b> by dragging the audio player. 
         Take as much time as you need on any sentence — there is no rush! 
         When you are done listening, click the <b>Done Listening</b> button.
       </p>
@@ -284,11 +285,11 @@
 
     <!-- 6. Survey ---------------------------------------------------------------- -->
     <Screen v-if="config.survey.enabled" title="Almost done">
-      <p>1. Which input device are you using for this experiment?</p>
+      <p>1. How were you listening to the audio?</p>
       <MultipleChoiceInput
         :response.sync="$magpie.measurements.device"
         orientation="horizontal"
-        :options="['Computer Mouse', 'Computer Trackpad', 'Other']"
+        :options="['Headphones', 'No Headphones']"
       />
       <p>2. Which hand are you using during this experiment?</p>
       <MultipleChoiceInput
