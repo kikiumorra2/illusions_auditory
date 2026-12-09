@@ -1,5 +1,4 @@
 item_id,text,condition_id,grammaticality,audio_file,duration
-filler_01,Which artist painted the mural near the station?,wh_question,G,audio/itemfiller_01_wh_question.wav,3.025
 filler_02,Why did the children leave their bicycles outside?,wh_question,G,audio/itemfiller_02_wh_question.wav,3.3
 filler_03,Where will your neighbors celebrate their anniversary tomorrow?,wh_question,G,audio/itemfiller_03_wh_question.wav,3.775
 filler_04,How many students submitted the assignment before noon?,wh_question,G,audio/itemfiller_04_wh_question.wav,3.45
@@ -28,7 +27,6 @@ filler_26,"If the weather improves, we can leave tomorrow.",conditional,G,audio/
 filler_27,"Because the elevator broke, everyone took the stairs.",causal_clause,G,audio/itemfiller_27_causal_clause.wav,3.55
 filler_28,Either the manager or the assistant will respond.,coordination,G,audio/itemfiller_28_coordination.wav,3.4
 filler_29,There are several interesting exhibits in the gallery.,existential,G,audio/itemfiller_29_existential.wav,3.25
-filler_30,"After the meeting, the director called everyone back.",fronted_adverbial,G,audio/itemfiller_30_fronted_adverbial.wav,3.45
 filler_31,Why does the students arrive so early today?,subject_verb_agreement,V,audio/itemfiller_31_subject_verb_agreement.wav,2.925
 filler_32,Where does the new librarians keep those records?,subject_verb_agreement,V,audio/itemfiller_32_subject_verb_agreement.wav,3.075
 filler_33,What makes the young athletes runs so quickly?,verb_form,V,audio/itemfiller_33_verb_form.wav,2.925
