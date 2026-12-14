@@ -93,12 +93,12 @@
 
       <div class="rating-question">
         <p>
-          <b>How much sense does this sentence make to you?</b>
+          <b>How plausible do you think this sentence is?</b>
         </p>
 
         <div class="scale-labels">
-          <span>Makes no sense at all</span>
-          <span>Makes complete sense</span>
+          <span>Not plausible at all</span>
+          <span>Completely plausible</span>
         </div>
 
         <div class="scale">
