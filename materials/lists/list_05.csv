@@ -1,36 +1,41 @@
 item_id,text,condition_id,grammaticality,audio_file,duration
-1,Were we recently talking with him about this?,aux,G,audio/item1_aux.wav,2.875
-2,Did you come up in the bathroom with the proof?,aux_fronted,G,audio/item2_aux_fronted.wav,2.7
+1,Were we recently talking with him in the cafeteria?,aux,G,audio/item1_aux.wav,3.3
+2,Did you come up in the bathroom with the example?,aux_fronted,G,audio/item2_aux_fronted.wav,2.975
 3,Did you talk about your dad to the problem?,aux_fronted_inverted,V,audio/item3_aux_fronted_inverted.wav,2.625
 4,Did you argue with the bill over your roommate?,aux_inverted,V,audio/item4_aux_inverted.wav,2.825
-5,Who did you apologize to for the mistake?,wh,G,audio/item5_wh.wav,2.725
+5,Who did you apologize to for the mistake?,wh,G,audio/item5_wh.wav,3.75
 6,What are you going to dress up for Halloween as?,wh_fronted,G,audio/item6_wh_fronted.wav,2.7
-7,Who were you talking on to the phone?,wh_fronted_inverted,V,audio/item7_wh_fronted_inverted.wav,2.325
-8,What are you sad about life in?,wh_inverted,V,audio/item8_wh_inverted.wav,2.125
+7,Who were you talking on with the phone?,wh_fronted_inverted,V,audio/item7_wh_fronted_inverted.wav,2.3
+8,What was she thinking about the reception at?,wh_inverted,V,audio/item8_wh_inverted.wav,2.675
 9,Do you dream about it at night?,aux,G,audio/item9_aux.wav,1.95
 10,Did you give that book for Christmas to her?,aux_fronted,G,audio/item10_aux_fronted.wav,2.675
-11,Did the manager meet about investors with a merger?,aux_fronted_inverted,V,audio/item11_aux_fronted_inverted.wav,3.45
+11,Did the manager meet with it about the investors?,aux_fronted_inverted,V,audio/item11_aux_fronted_inverted.wav,3.175
 12,Did you travel with the break during your sister?,aux_inverted,V,audio/item12_aux_inverted.wav,2.925
 13,What were you collaborating on with your friend?,wh,G,audio/item13_wh.wav,2.675
-14,What were you debating with them about?,wh_fronted,G,audio/item14_wh_fronted.wav,2.325
+14,What were you debating with your team about?,wh_fronted,G,audio/item14_wh_fronted.wav,2.475
 15,When are you traveling with until John?,wh_fronted_inverted,V,audio/item15_wh_fronted_inverted.wav,2.5
 16,What is she playing with the treehouse in?,wh_inverted,V,audio/item16_wh_inverted.wav,2.4
-17,Was she listening to Mitski until midnight?,aux,G,audio/item17_aux.wav,2.85
+17,Was she listening to rap until midnight?,aux,G,audio/item17_aux.wav,2.65
 18,Are dogs better than cats at running?,aux_fronted,G,audio/item18_aux_fronted.wav,2.5
-19,Did you decide to go with the park to her?,aux_fronted_inverted,V,audio/item19_aux_fronted_inverted.wav,2.675
-20,Did Alice talk to dinner after her crush?,aux_inverted,V,audio/item20_aux_inverted.wav,2.7
+19,Did you decide to go with the park to your mom?,aux_fronted_inverted,V,audio/item19_aux_fronted_inverted.wav,2.85
+20,Did Alice talk to dinner after her son?,aux_inverted,V,audio/item20_aux_inverted.wav,2.625
 21,What did the bus collide with during the storm?,wh,G,audio/item21_wh.wav,2.675
 22,What were you searching during the lecture for?,wh_fronted,G,audio/item22_wh_fronted.wav,2.6
 23,Who was the actor laughing in at this scene?,wh_fronted_inverted,V,audio/item23_wh_fronted_inverted.wav,2.65
-24,Who were you waiting for the restaurant outside?,wh_inverted,V,audio/item24_wh_inverted.wav,2.9
-25,Did you consult with the doctor about the diagnosis?,aux,G,audio/item25_aux.wav,3.525
-26,Did Emma confide about her divorce in her therapist?,aux_fronted,G,audio/item26_aux_fronted.wav,3.55
-27,Did the student interfere with the experiment during his equipment?,aux_fronted_inverted,V,audio/item27_aux_fronted_inverted.wav,3.95
+24,Who were you waiting for the gate at?,wh_inverted,V,audio/item24_wh_inverted.wav,2.2
+25,Did you consult with your doctor about the diagnosis?,aux,G,audio/item25_aux.wav,3.55
+26,Did Emma confide about her job in you?,aux_fronted,G,audio/item26_aux_fronted.wav,2.65
+27,Did the student interfere during his equipment with the experiment?,aux_fronted_inverted,V,audio/item27_aux_fronted_inverted.wav,4.1
 28,Did you end up at your date on the bar?,aux_inverted,V,audio/item28_aux_inverted.wav,2.45
 29,What was he thinking about in his room?,wh,G,audio/item29_wh.wav,2.35
 30,What did she get up during the night to?,wh_fronted,G,audio/item30_wh_fronted.wav,2.35
-31,What did she complain about work at?,wh_fronted_inverted,,audio/item31_wh_fronted_inverted.wav,2.35
-32,What did they agree in on the meeting?,wh_inverted,,audio/item32_wh_inverted.wav,2.175
-33,Was she staring at the gardener through the window?,aux,,audio/item33_aux.wav,2.85
-34,Did he object at the hearing to the proposal?,aux_fronted,,audio/item34_aux_fronted.wav,2.85
-35,Did the director disagree with the budget about the producer?,aux_fronted_inverted,,audio/item35_aux_fronted_inverted.wav,3.95
+31,What did she complain at about work?,wh_fronted_inverted,V,audio/item31_wh_fronted_inverted.wav,2.5
+32,What did they agree on the meeting in?,wh_inverted,V,audio/item32_wh_inverted.wav,2.35
+33,Was she staring at the gardener in the hall?,aux,G,audio/item33_aux.wav,2.55
+34,Did he object at the hearing to the proposal?,aux_fronted,G,audio/item34_aux_fronted.wav,2.85
+35,Did the director disagree about me with the budget?,aux_fronted_inverted,V,audio/item35_aux_fronted_inverted.wav,3.375
+36,Did he hang out with home at you?,aux_inverted,V,audio/item36_aux_inverted.wav,2.15
+37,Who did you reach out to regarding the scholarship?,wh,G,audio/item37_wh.wav,3.0
+38,Who did she check in during the flight with?,wh_fronted,G,audio/item38_wh_fronted.wav,2.525
+39,What did you run away in from the forest?,wh_fronted_inverted,V,audio/item39_wh_fronted_inverted.wav,2.575
+40,Who did you go out with college in?,wh_inverted,V,audio/item40_wh_inverted.wav,2.3
