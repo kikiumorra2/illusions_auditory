@@ -1,20 +1,20 @@
 item_id,text,condition_id,grammaticality,audio_file,duration
-1,Who were we recently talking with about this?,wh,G,audio/item1_wh.wav,2.85
-1,Who were we recently talking about this with?,wh_fronted,G,audio/item1_wh_fronted.wav,2.925
-1,Who were we recently talking about with this?,wh_fronted_inverted,V,audio/item1_wh_fronted_inverted.wav,2.825
-1,Who were we recently talking with this about?,wh_inverted,V,audio/item1_wh_inverted.wav,2.8
-1,Were we recently talking with him about this?,aux,G,audio/item1_aux.wav,2.875
-1,Were we recently talking about this with him?,aux_fronted,G,audio/item1_aux_fronted.wav,2.8
-1,Were we recently talking about him with this?,aux_fronted_inverted,V,audio/item1_aux_fronted_inverted.wav,2.825
-1,Were we recently talking with this about him?,aux_inverted,V,audio/item1_aux_inverted.wav,2.825
+1,Who were we recently talking with in the cafeteria?,wh,G,audio/item1_wh.wav,3.25
+1,Who were we recently talking in the cafeteria with?,wh_fronted,G,audio/item1_wh_fronted.wav,3.25
+1,Who were we recently talking in with the cafeteria?,wh_fronted_inverted,V,audio/item1_wh_fronted_inverted.wav,3.25
+1,Who were we recently talking with the cafeteria in?,wh_inverted,V,audio/item1_wh_inverted.wav,3.325
+1,Were we recently talking with him in the cafeteria?,aux,G,audio/item1_aux.wav,3.3
+1,Were we recently talking in the cafeteria with him?,aux_fronted,G,audio/item1_aux_fronted.wav,3.25
+1,Were we recently talking in him with the cafeteria?,aux_fronted_inverted,V,audio/item1_aux_fronted_inverted.wav,3.25
+1,Were we recently talking with the cafeteria in him?,aux_inverted,V,audio/item1_aux_inverted.wav,3.35
 2,What did you come up with in the bathroom?,wh,G,audio/item2_wh.wav,2.325
 2,What did you come up in the bathroom with?,wh_fronted,G,audio/item2_wh_fronted.wav,2.4
 2,What did you come up in with the bathroom?,wh_fronted_inverted,V,audio/item2_wh_fronted_inverted.wav,2.375
 2,What did you come up with the bathroom in?,wh_inverted,V,audio/item2_wh_inverted.wav,2.375
-2,Did you come up with the proof in the bathroom?,aux,G,audio/item2_aux.wav,2.725
-2,Did you come up in the bathroom with the proof?,aux_fronted,G,audio/item2_aux_fronted.wav,2.7
-2,Did you come up in the proof with the bathroom?,aux_fronted_inverted,V,audio/item2_aux_fronted_inverted.wav,2.6
-2,Did you come up with the bathroom in the proof?,aux_inverted,V,audio/item2_aux_inverted.wav,2.7
+2,Did you come up with the example in the bathroom?,aux,G,audio/item2_aux.wav,2.95
+2,Did you come up in the bathroom with the example?,aux_fronted,G,audio/item2_aux_fronted.wav,2.975
+2,Did you come up in the example with the bathroom?,aux_fronted_inverted,V,audio/item2_aux_fronted_inverted.wav,3.025
+2,Did you come up with the bathroom in the example?,aux_inverted,V,audio/item2_aux_inverted.wav,2.95
 3,Who did you talk to about the problem?,wh,G,audio/item3_wh.wav,2.475
 3,Who did you talk about the problem to?,wh_fronted,G,audio/item3_wh_fronted.wav,2.55
 3,Who did you talk about to the problem?,wh_fronted_inverted,V,audio/item3_wh_fronted_inverted.wav,2.425
@@ -31,14 +31,14 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 4,Did you argue over the bill with your roommate?,aux_fronted,G,audio/item4_aux_fronted.wav,2.8
 4,Did you argue over your roommate with the bill?,aux_fronted_inverted,V,audio/item4_aux_fronted_inverted.wav,2.775
 4,Did you argue with the bill over your roommate?,aux_inverted,V,audio/item4_aux_inverted.wav,2.825
-5,Who did you apologize to for the mistake?,wh,G,audio/item5_wh.wav,2.725
+5,Who did you apologize to for the mistake?,wh,G,audio/item5_wh.wav,3.75
 5,Who did you apologize for the mistake to?,wh_fronted,G,audio/item5_wh_fronted.wav,2.775
 5,Who did you apologize for to the mistake?,wh_fronted_inverted,V,audio/item5_wh_fronted_inverted.wav,2.7
 5,Who did you apologize to the mistake for?,wh_inverted,V,audio/item5_wh_inverted.wav,2.8
-5,Did you apologize to your boss for the mistake?,aux,G,audio/item5_aux.wav,2.925
-5,Did you apologize for the mistake to your boss?,aux_fronted,G,audio/item5_aux_fronted.wav,2.975
-5,Did you apologize for your boss to the mistake?,aux_fronted_inverted,V,audio/item5_aux_fronted_inverted.wav,3.0
-5,Did you apologize to the mistake for your boss?,aux_inverted,V,audio/item5_aux_inverted.wav,2.9
+5,Did you apologize to him for the mistake?,aux,G,audio/item5_aux.wav,2.725
+5,Did you apologize for the mistake to him?,aux_fronted,G,audio/item5_aux_fronted.wav,2.775
+5,Did you apologize for him to the mistake?,aux_fronted_inverted,V,audio/item5_aux_fronted_inverted.wav,2.75
+5,Did you apologize to the mistake for him?,aux_inverted,V,audio/item5_aux_inverted.wav,2.675
 6,What are you going to dress up as for Halloween?,wh,G,audio/item6_wh.wav,2.7
 6,What are you going to dress up for Halloween as?,wh_fronted,G,audio/item6_wh_fronted.wav,2.7
 6,What are you going to dress up for as Halloween?,wh_fronted_inverted,V,audio/item6_wh_fronted_inverted.wav,2.6
@@ -47,22 +47,22 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 6,Are you going to dress up for Halloween as something?,aux_fronted,G,audio/item6_aux_fronted.wav,2.975
 6,Are you going to dress up for something as Halloween?,aux_fronted_inverted,V,audio/item6_aux_fronted_inverted.wav,2.875
 6,Are you going to dress up as Halloween for something?,aux_inverted,V,audio/item6_aux_inverted.wav,3.1
-7,Who were you talking to on the phone?,wh,G,audio/item7_wh.wav,2.375
-7,Who were you talking on the phone to?,wh_fronted,G,audio/item7_wh_fronted.wav,2.3
-7,Who were you talking on to the phone?,wh_fronted_inverted,V,audio/item7_wh_fronted_inverted.wav,2.325
-7,Who were you talking to the phone on?,wh_inverted,V,audio/item7_wh_inverted.wav,2.4
-7,Were you talking to him on the phone?,aux,G,audio/item7_aux.wav,2.3
-7,Were you talking on the phone to him?,aux_fronted,G,audio/item7_aux_fronted.wav,2.375
-7,Were you talking on him to the phone?,aux_fronted_inverted,V,audio/item7_aux_fronted_inverted.wav,2.325
-7,Were you talking to the phone on him?,aux_inverted,V,audio/item7_aux_inverted.wav,2.375
-8,What are you sad about in life?,wh,G,audio/item8_wh.wav,2.025
-8,What are you sad in life about?,wh_fronted,G,audio/item8_wh_fronted.wav,2.05
-8,What are you sad in about life?,wh_fronted_inverted,V,audio/item8_wh_fronted_inverted.wav,2.05
-8,What are you sad about life in?,wh_inverted,V,audio/item8_wh_inverted.wav,2.125
-8,Are you sad about something in life?,aux,G,audio/item8_aux.wav,2.275
-8,Are you sad in life about something?,aux_fronted,G,audio/item8_aux_fronted.wav,2.4
-8,Are you sad in something about life?,aux_fronted_inverted,V,audio/item8_aux_fronted_inverted.wav,2.375
-8,Are you sad about life in something?,aux_inverted,V,audio/item8_aux_inverted.wav,2.4
+7,Who were you talking with on the phone?,wh,G,audio/item7_wh.wav,2.3
+7,Who were you talking on the phone with?,wh_fronted,G,audio/item7_wh_fronted.wav,2.3
+7,Who were you talking on with the phone?,wh_fronted_inverted,V,audio/item7_wh_fronted_inverted.wav,2.3
+7,Who were you talking with the phone on?,wh_inverted,V,audio/item7_wh_inverted.wav,2.35
+7,Were you talking with him on the phone?,aux,G,audio/item7_aux.wav,2.35
+7,Were you talking on the phone with him?,aux_fronted,G,audio/item7_aux_fronted.wav,2.325
+7,Were you talking on him with the phone?,aux_fronted_inverted,V,audio/item7_aux_fronted_inverted.wav,2.4
+7,Were you talking with the phone on him?,aux_inverted,V,audio/item7_aux_inverted.wav,2.35
+8,What was she thinking about at the reception?,wh,G,audio/item8_wh.wav,2.575
+8,What was she thinking at the reception about?,wh_fronted,G,audio/item8_wh_fronted.wav,2.6
+8,What was she thinking at about the reception?,wh_fronted_inverted,V,audio/item8_wh_fronted_inverted.wav,2.75
+8,What was she thinking about the reception at?,wh_inverted,V,audio/item8_wh_inverted.wav,2.675
+8,Was she thinking about her ex-boyfriend at the reception?,aux,G,audio/item8_aux.wav,3.35
+8,Was she thinking at the reception about her ex-boyfriend?,aux_fronted,G,audio/item8_aux_fronted.wav,3.475
+8,Was she thinking at her ex-boyfriend about the reception?,aux_fronted_inverted,V,audio/item8_aux_fronted_inverted.wav,3.4
+8,Was she thinking about the reception at her ex-boyfriend?,aux_inverted,V,audio/item8_aux_inverted.wav,3.375
 9,What do you dream about at night?,wh,G,audio/item9_wh.wav,2.0
 9,What do you dream at night about?,wh_fronted,G,audio/item9_wh_fronted.wav,1.975
 9,What do you dream at about night?,wh_fronted_inverted,V,audio/item9_wh_fronted_inverted.wav,2.15
@@ -79,14 +79,14 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 10,Did you give that book for Christmas to her?,aux_fronted,G,audio/item10_aux_fronted.wav,2.675
 10,Did you give that book for her to Christmas?,aux_fronted_inverted,V,audio/item10_aux_fronted_inverted.wav,2.7
 10,Did you give that book to Christmas for her?,aux_inverted,V,audio/item10_aux_inverted.wav,2.725
-11,What did the manager meet with investors about?,wh,G,audio/item11_wh.wav,3.0
-11,What did the manager meet about with inverstors?,wh_fronted,G,audio/item11_wh_fronted.wav,3.125
-11,What did the manager meet with about investors?,wh_fronted_inverted,V,audio/item11_wh_fronted_inverted.wav,3.075
-11,What did the manager meet about investors with?,wh_inverted,V,audio/item11_wh_inverted.wav,3.075
-11,Did the manager meet with investors about a merger?,aux,G,audio/item11_aux.wav,3.425
-11,Did the manager meet about a merger with investors?,aux_fronted,G,audio/item11_aux_fronted.wav,3.425
-11,Did the manager meet about investors with a merger?,aux_fronted_inverted,V,audio/item11_aux_fronted_inverted.wav,3.45
-11,Did the manager meet with a merger about investors?,aux_inverted,V,audio/item11_aux_inverted.wav,3.55
+11,What did the manager meet about with the investors?,wh,G,audio/item11_wh.wav,3.15
+11,What did the manager meet with the investors about?,wh_fronted,G,audio/item11_wh_fronted.wav,3.15
+11,What did the manager meet with about the investors?,wh_fronted_inverted,V,audio/item11_wh_fronted_inverted.wav,3.175
+11,What did the manager meet about the investors with?,wh_inverted,V,audio/item11_wh_inverted.wav,3.125
+11,Did the manager meet about it with the investors?,aux,G,audio/item11_aux.wav,3.175
+11,Did the manager meet with the investors about it?,aux_fronted,G,audio/item11_aux_fronted.wav,3.25
+11,Did the manager meet with it about the investors?,aux_fronted_inverted,V,audio/item11_aux_fronted_inverted.wav,3.175
+11,Did the manager meet about the investors with it?,aux_inverted,V,audio/item11_aux_inverted.wav,3.2
 12,Who did you travel with during the break?,wh,G,audio/item12_wh.wav,2.55
 12,Who did you travel during the break with?,wh_fronted,G,audio/item12_wh_fronted.wav,2.475
 12,Who did you travel during with the break?,wh_fronted_inverted,V,audio/item12_wh_fronted_inverted.wav,2.575
@@ -99,18 +99,18 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 13,What were you collaborating with your friend on?,wh_fronted,G,audio/item13_wh_fronted.wav,2.65
 13,What were you collaborating with on your friend?,wh_fronted_inverted,V,audio/item13_wh_fronted_inverted.wav,2.575
 13,What were you collaborating on your friend with?,wh_inverted,V,audio/item13_wh_inverted.wav,2.625
-13,Did you collaborate on the project with your friend?,aux,G,audio/item13_aux.wav,3.075
-13,Did you collaborate with your friend on the project?,aux_fronted,G,audio/item13_aux_fronted.wav,3.025
-13,Did you collaborate with the project on your friend?,aux_fronted_inverted,V,audio/item13_aux_fronted_inverted.wav,3.075
-13,Did you collaborate on your friend with the project?,aux_inverted,V,audio/item13_aux_inverted.wav,3.075
-14,What were you debating about with them?,wh,G,audio/item14_wh.wav,2.325
-14,What were you debating with them about?,wh_fronted,G,audio/item14_wh_fronted.wav,2.325
-14,What were you debating with about them?,wh_fronted_inverted,V,audio/item14_wh_fronted_inverted.wav,2.3
-14,What were you debating about them with?,wh_inverted,V,audio/item14_wh_inverted.wav,2.35
-14,Were you debating about it with them?,aux,G,audio/item14_aux.wav,2.375
-14,Were you debating with them about it?,aux_fronted,G,audio/item14_aux_fronted.wav,2.325
-14,Were you debating with it about them?,aux_fronted_inverted,V,audio/item14_aux_fronted_inverted.wav,2.375
-14,Were you debating about them with it?,aux_inverted,V,audio/item14_aux_inverted.wav,2.4
+13,Were you collaborating on the project with your friend?,aux,G,audio/item13_aux.wav,3.175
+13,Were you collaborating with your friend on the project?,aux_fronted,G,audio/item13_aux_fronted.wav,3.225
+13,Were you collaborating with the project on your friend?,aux_fronted_inverted,V,audio/item13_aux_fronted_inverted.wav,3.225
+13,Were you collaborating on your friend with the project?,aux_inverted,V,audio/item13_aux_inverted.wav,3.175
+14,What were you debating about with your team?,wh,G,audio/item14_wh.wav,2.55
+14,What were you debating with your team about?,wh_fronted,G,audio/item14_wh_fronted.wav,2.475
+14,What were you debating with about your team?,wh_fronted_inverted,V,audio/item14_wh_fronted_inverted.wav,2.575
+14,What were you debating about your team with?,wh_inverted,V,audio/item14_wh_inverted.wav,2.55
+14,Were you debating about it with your team?,aux,G,audio/item14_aux.wav,2.55
+14,Were you debating with your team about it?,aux_fronted,G,audio/item14_aux_fronted.wav,2.5
+14,Were you debating with it about your team?,aux_fronted_inverted,V,audio/item14_aux_fronted_inverted.wav,2.55
+14,Were you debating about your team with it?,aux_inverted,V,audio/item14_aux_inverted.wav,2.55
 15,When are you traveling until with John?,wh,G,audio/item15_wh.wav,2.45
 15,When are you traveling with John until?,wh_fronted,G,audio/item15_wh_fronted.wav,2.55
 15,When are you traveling with until John?,wh_fronted_inverted,V,audio/item15_wh_fronted_inverted.wav,2.5
@@ -123,18 +123,18 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 16,What is she playing in the treehouse with?,wh_fronted,G,audio/item16_wh_fronted.wav,2.4
 16,What is she playing in with the treehouse?,wh_fronted_inverted,V,audio/item16_wh_fronted_inverted.wav,2.325
 16,What is she playing with the treehouse in?,wh_inverted,V,audio/item16_wh_inverted.wav,2.4
-16,Is she playing with a doll in the treehouse?,aux,G,audio/item16_aux.wav,2.675
-16,Is she playing in the treehouse with a doll?,aux_fronted,G,audio/item16_aux_fronted.wav,2.575
-16,Is she playing in a doll with the treehouse?,aux_fronted_inverted,V,audio/item16_aux_fronted_inverted.wav,2.6
-16,Is she playing with the treehouse in a doll?,aux_inverted,V,audio/item16_aux_inverted.wav,2.55
+16,Is she playing with dolls in the treehouse?,aux,G,audio/item16_aux.wav,2.6
+16,Is she playing in the treehouse with dolls?,aux_fronted,G,audio/item16_aux_fronted.wav,2.6
+16,Is she playing in dolls with the treehouse?,aux_fronted_inverted,V,audio/item16_aux_fronted_inverted.wav,2.6
+16,Is she playing with the treehouse in dolls?,aux_inverted,V,audio/item16_aux_inverted.wav,2.6
 17,What was she listening to until midnight?,wh,G,audio/item17_wh.wav,2.4
 17,What was she listening until midnight to?,wh_fronted,G,audio/item17_wh_fronted.wav,2.75
 17,What was she listening until to midnight?,wh_fronted_inverted,V,audio/item17_wh_fronted_inverted.wav,2.675
 17,What was she listening to midnight until?,wh_inverted,V,audio/item17_wh_inverted.wav,2.5
-17,Was she listening to Mitski until midnight?,aux,G,audio/item17_aux.wav,2.85
-17,Was she listening until midnight to Mitski?,aux_fronted,G,audio/item17_aux_fronted.wav,3.05
-17,Was she listening until Mitski to midnight?,aux_fronted_inverted,V,audio/item17_aux_fronted_inverted.wav,3.025
-17,Was she listening to midnight unil Mitski?,aux_inverted,V,audio/item17_aux_inverted.wav,2.8
+17,Was she listening to rap until midnight?,aux,G,audio/item17_aux.wav,2.65
+17,Was she listening until midnight to rap?,aux_fronted,G,audio/item17_aux_fronted.wav,2.875
+17,Was she listening until rap to midnight?,aux_fronted_inverted,V,audio/item17_aux_fronted_inverted.wav,2.775
+17,Was she listening to midnight until rap?,aux_inverted,V,audio/item17_aux_inverted.wav,2.7
 18,What are dogs better at than cats?,wh,G,audio/item18_wh.wav,2.35
 18,What are dogs better than cats at?,wh_fronted,G,audio/item18_wh_fronted.wav,2.275
 18,What are dogs better than at cats?,wh_fronted_inverted,V,audio/item18_wh_fronted_inverted.wav,2.25
@@ -143,30 +143,30 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 18,Are dogs better than cats at running?,aux_fronted,G,audio/item18_aux_fronted.wav,2.5
 18,Are dogs better than running at cats?,aux_fronted_inverted,V,audio/item18_aux_fronted_inverted.wav,2.45
 18,Are dogs better at cats than running?,aux_inverted,V,audio/item18_aux_inverted.wav,2.475
-19,Where did you decide to go to with her?,wh,G,audio/item19_wh.wav,2.45
-19,Where did you decide to go with her to?,wh_fronted,G,audio/item19_wh_fronted.wav,2.45
-19,Where did you decide to go with to her?,wh_fronted_inverted,V,audio/item19_wh_fronted_inverted.wav,2.425
-19,Where did you decide to go to her with?,wh_inverted,V,audio/item19_wh_inverted.wav,2.4
-19,Did you decide to go to the park with her?,aux,G,audio/item19_aux.wav,2.625
-19,Did you decide to go with her to the park?,aux_fronted,G,audio/item19_aux_fronted.wav,2.6
-19,Did you decide to go with the park to her?,aux_fronted_inverted,V,audio/item19_aux_fronted_inverted.wav,2.675
-19,Did you decide to go to her with the park?,aux_inverted,V,audio/item19_aux_inverted.wav,2.625
+19,Where did you decide to go to with your mom?,wh,G,audio/item19_wh.wav,2.65
+19,Where did you decide to go with your mom to?,wh_fronted,G,audio/item19_wh_fronted.wav,2.6
+19,Where did you decide to go with to your mom?,wh_fronted_inverted,V,audio/item19_wh_fronted_inverted.wav,2.625
+19,Where did you decide to go to your mom with?,wh_inverted,V,audio/item19_wh_inverted.wav,2.65
+19,Did you decide to go to the park with your mom?,aux,G,audio/item19_aux.wav,2.875
+19,Did you decide to go with your mom to the park?,aux_fronted,G,audio/item19_aux_fronted.wav,2.875
+19,Did you decide to go with the park to your mom?,aux_fronted_inverted,V,audio/item19_aux_fronted_inverted.wav,2.85
+19,Did you decide to go to your mom with the park?,aux_inverted,V,audio/item19_aux_inverted.wav,2.825
 20,Who did Alice talk to after dinner?,wh,G,audio/item20_wh.wav,2.4
 20,Who did Alice talk after dinner to?,wh_fronted,G,audio/item20_wh_fronted.wav,2.45
 20,Who did Alice talk after to dinner?,wh_fronted_inverted,V,audio/item20_wh_fronted_inverted.wav,2.425
 20,Who did Alice talk to dinner after?,wh_inverted,V,audio/item20_wh_inverted.wav,2.425
-20,Did Alice talk to her crush after dinner?,aux,G,audio/item20_aux.wav,2.7
-20,Did Alice talk after dinner to her crush?,aux_fronted,G,audio/item20_aux_fronted.wav,2.725
-20,Did Alice talk after her crush to dinner?,aux_fronted_inverted,V,audio/item20_aux_fronted_inverted.wav,2.775
-20,Did Alice talk to dinner after her crush?,aux_inverted,V,audio/item20_aux_inverted.wav,2.7
+20,Did Alice talk to her son after dinner?,aux,G,audio/item20_aux.wav,2.65
+20,Did Alice talk after dinner to her son?,aux_fronted,G,audio/item20_aux_fronted.wav,2.75
+20,Did Alice talk after her son to dinner?,aux_fronted_inverted,V,audio/item20_aux_fronted_inverted.wav,2.7
+20,Did Alice talk to dinner after her son?,aux_inverted,V,audio/item20_aux_inverted.wav,2.625
 21,What did the bus collide with during the storm?,wh,G,audio/item21_wh.wav,2.675
 21,What did the bus collide during the storm with?,wh_fronted,G,audio/item21_wh_fronted.wav,2.725
 21,What did the bus collide during with the storm?,wh_fronted_inverted,V,audio/item21_wh_fronted_inverted.wav,2.7
 21,What did the bus collide with the storm during?,wh_inverted,V,audio/item21_wh_inverted.wav,2.7
-21,Did the bus collide with something during the storm?,aux,G,audio/item21_aux.wav,2.95
-21,Did the bus collide during the storm with something?,aux_fronted,G,audio/item21_aux_fronted.wav,2.975
-21,Did the bus collide during something with the storm?,aux_fronted_inverted,V,audio/item21_aux_fronted_inverted.wav,2.925
-21,Did the bus collide with the storm during something?,aux_inverted,V,audio/item21_aux_inverted.wav,3.05
+21,Did the bus collide with it during the storm?,aux,G,audio/item21_aux.wav,2.675
+21,Did the bus collide during the storm with it?,aux_fronted,G,audio/item21_aux_fronted.wav,2.65
+21,Did the bus collide during it with the storm?,aux_fronted_inverted,V,audio/item21_aux_fronted_inverted.wav,2.625
+21,Did the bus collide with the storm during it?,aux_inverted,V,audio/item21_aux_inverted.wav,2.675
 22,What were you searching for during the lecture?,wh,G,audio/item22_wh.wav,2.575
 22,What were you searching during the lecture for?,wh_fronted,G,audio/item22_wh_fronted.wav,2.6
 22,What were you searching during for the lecture?,wh_fronted_inverted,V,audio/item22_wh_fronted_inverted.wav,2.625
@@ -178,43 +178,43 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 23,Who was the actor laughing at in this scene?,wh,G,audio/item23_wh.wav,2.675
 23,Who was the actor laughing in this scene at?,wh_fronted,G,audio/item23_wh_fronted.wav,2.625
 23,Who was the actor laughing in at this scene?,wh_fronted_inverted,V,audio/item23_wh_fronted_inverted.wav,2.65
-23,Whoe was the actor laughing at this scene in?,wh_inverted,V,audio/item23_wh_inverted.wav,2.75
+23,Who was the actor laughing at this scene in?,wh_inverted,V,audio/item23_wh_inverted.wav,2.675
 23,Was the actor laughing at someone in this scene?,aux,G,audio/item23_aux.wav,2.8
 23,Was the actor laughing in this scene at someone?,aux_fronted,G,audio/item23_aux_fronted.wav,2.85
 23,Was the actor laughing in someone at this scene?,aux_fronted_inverted,V,audio/item23_aux_fronted_inverted.wav,2.975
 23,Was the actor laughing at this scene in someone?,aux_inverted,V,audio/item23_aux_inverted.wav,3.025
-24,Who were you waiting for outside the restaurant?,wh,G,audio/item24_wh.wav,2.85
-24,Who were you waiting outside the restaurant for?,wh_fronted,G,audio/item24_wh_fronted.wav,2.775
-24,Who were you waiting outside for the restaurant?,wh_fronted_inverted,V,audio/item24_wh_fronted_inverted.wav,2.825
-24,Who were you waiting for the restaurant outside?,wh_inverted,V,audio/item24_wh_inverted.wav,2.9
-24,Were you waiting for me outside the restaurant?,aux,G,audio/item24_aux.wav,2.85
-24,Were you waiting outside the restaurant for me?,aux_fronted,G,audio/item24_aux_fronted.wav,2.775
-24,Were you waiting outside me for the restaurant?,aux_fronted_inverted,V,audio/item24_aux_fronted_inverted.wav,2.775
-24,Were you waiting for the restaurant outside me?,aux_inverted,V,audio/item24_aux_inverted.wav,2.85
+24,Who were you waiting for at the gate?,wh,G,audio/item24_wh.wav,2.85
+24,Who were you waiting at the gate for?,wh_fronted,G,audio/item24_wh_fronted.wav,2.2
+24,Who were you waiting at for the gate?,wh_fronted_inverted,V,audio/item24_wh_fronted_inverted.wav,2.2
+24,Who were you waiting for the gate at?,wh_inverted,V,audio/item24_wh_inverted.wav,2.2
+24,Were you waiting for me at the gate?,aux,G,audio/item24_aux.wav,2.175
+24,Were you waiting at the gate for me?,aux_fronted,G,audio/item24_aux_fronted.wav,2.225
+24,Were you waiting at me for the gate?,aux_fronted_inverted,V,audio/item24_aux_fronted_inverted.wav,2.15
+24,Were you waiting for the gate at me?,aux_inverted,V,audio/item24_aux_inverted.wav,2.225
 25,Who did you consult with about the diagnosis?,wh,G,audio/item25_wh.wav,3.1
 25,Who did you consult about the diagnosis with?,wh_fronted,G,audio/item25_wh_fronted.wav,3.25
 25,Who did you consult about with the diagnosis?,wh_fronted_inverted,V,audio/item25_wh_fronted_inverted.wav,3.2
-25,Who did you consul with the diagnosis about?,wh_inverted,V,audio/item25_wh_inverted.wav,3.175
-25,Did you consult with the doctor about the diagnosis?,aux,G,audio/item25_aux.wav,3.525
-25,Did you consult about the diagnosis with the doctor?,aux_fronted,G,audio/item25_aux_fronted.wav,3.625
-25,Did you consult about the doctor with the diagnosis?,aux_fronted_inverted,V,audio/item25_aux_fronted_inverted.wav,3.475
-25,Did you consult with the diagnosis about the doctor?,aux_inverted,V,audio/item25_aux_inverted.wav,3.675
-26,Who did Emma confide in about her divorce?,wh,G,audio/item26_wh.wav,3.0
-26,Who did Emma confide about her divorce in?,wh_fronted,G,audio/item26_wh_fronted.wav,2.975
-26,Who did Emma confide about in her divorce?,wh_fronted_inverted,V,audio/item26_wh_fronted_inverted.wav,2.95
-26,Who did Emma confide in her divorce about?,wh_inverted,V,audio/item26_wh_inverted.wav,3.0
-26,Did Emma confide in her therapist about her divorce?,aux,G,audio/item26_aux.wav,3.5
-26,Did Emma confide about her divorce in her therapist?,aux_fronted,G,audio/item26_aux_fronted.wav,3.55
-26,Did Emma confide about her therapist in her divorce?,aux_fronted_inverted,V,audio/item26_aux_fronted_inverted.wav,3.475
-26,Did Emma confide in her divorce about her therapist?,aux_inverted,V,audio/item26_aux_inverted.wav,3.625
+25,Who did you consult with the diagnosis about?,wh_inverted,V,audio/item25_wh_inverted.wav,3.15
+25,Did you consult with your doctor about the diagnosis?,aux,G,audio/item25_aux.wav,3.55
+25,Did you consult about the diagnosis with your doctor?,aux_fronted,G,audio/item25_aux_fronted.wav,3.725
+25,Did you consult about your doctor with the diagnosis?,aux_fronted_inverted,V,audio/item25_aux_fronted_inverted.wav,3.575
+25,Did you consult with the diagnosis about your doctor?,aux_inverted,V,audio/item25_aux_inverted.wav,3.725
+26,Who did Emma confide in about her job?,wh,G,audio/item26_wh.wav,2.725
+26,Who did Emma confide about her job in?,wh_fronted,G,audio/item26_wh_fronted.wav,2.8
+26,Who did Emma confide about in her job?,wh_fronted_inverted,V,audio/item26_wh_fronted_inverted.wav,2.775
+26,Who did Emma confide in her job about?,wh_inverted,V,audio/item26_wh_inverted.wav,2.675
+26,Did Emma confide in you about her job?,aux,G,audio/item26_aux.wav,2.675
+26,Did Emma confide about her job in you?,aux_fronted,G,audio/item26_aux_fronted.wav,2.65
+26,Did Emma confide about you in her job?,aux_fronted_inverted,V,audio/item26_aux_fronted_inverted.wav,2.65
+26,Did Emma confide in her job about you?,aux_inverted,V,audio/item26_aux_inverted.wav,2.6
 27,What did the student interfere with during the experiment?,wh,G,audio/item27_wh.wav,3.275
 27,What did the student interfere during the experiment with?,wh_fronted,G,audio/item27_wh_fronted.wav,3.3
 27,What did the student interfere during with the experiment?,wh_fronted_inverted,V,audio/item27_wh_fronted_inverted.wav,3.3
 27,What did the student interfere with the experiment during?,wh_inverted,V,audio/item27_wh_inverted.wav,3.325
 27,Did the student interfere with his equipment during the experiment?,aux,G,audio/item27_aux.wav,3.9
 27,Did the student interfere during the experiment with his equipment?,aux_fronted,G,audio/item27_aux_fronted.wav,3.95
-27,Did the student interfere with the experiment during his equipment?,aux_fronted_inverted,V,audio/item27_aux_fronted_inverted.wav,3.95
-27,Did the student interfere during his equipment with the experiment?,aux_inverted,V,audio/item27_aux_inverted.wav,4.1
+27,Did the student interfere during his equipment with the experiment?,aux_fronted_inverted,V,audio/item27_aux_fronted_inverted.wav,4.1
+27,Did the student interfere with the experiment during his equipment?,aux_inverted,V,audio/item27_aux_inverted.wav,3.95
 28,Where did you end up at on your date?,wh,G,audio/item28_wh.wav,2.25
 28,Where did you end up on your date at?,wh_fronted,G,audio/item28_wh_fronted.wav,2.25
 28,Where did you end up on at your date?,wh_fronted_inverted,V,audio/item28_wh_fronted_inverted.wav,2.225
@@ -227,10 +227,10 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 29,What was he thinking in his room about?,wh_fronted,G,audio/item29_wh_fronted.wav,2.275
 29,What was he thinking in about his room?,wh_fronted_inverted,V,audio/item29_wh_fronted_inverted.wav,2.45
 29,What was he thinking about his room in?,wh_inverted,V,audio/item29_wh_inverted.wav,2.4
-29,Was he thinking about jobs in his room?,aux,G,audio/item29_aux.wav,2.6
-29,Was he thinking in his room about jobs?,aux_fronted,G,audio/item29_aux_fronted.wav,2.5
-29,Was he thinking in jobs about his room?,aux_fronted_inverted,V,audio/item29_aux_fronted_inverted.wav,2.65
-29,Was he thinking about his room in jobs?,aux_inverted,V,audio/item29_aux_inverted.wav,2.625
+29,Was he thinking about capitalism in his room?,aux,G,audio/item29_aux.wav,3.125
+29,Was he thinking in his room about capitalism?,aux_fronted,G,audio/item29_aux_fronted.wav,3.0
+29,Was he thinking in capitalism about his room?,aux_fronted_inverted,V,audio/item29_aux_fronted_inverted.wav,3.15
+29,Was he thinking about his room in capitalism?,aux_inverted,V,audio/item29_aux_inverted.wav,3.1
 30,What did she get up to during the night?,wh,G,audio/item30_wh.wav,2.275
 30,What did she get up during the night to?,wh_fronted,G,audio/item30_wh_fronted.wav,2.35
 30,What did she get up during to the night?,wh_fronted_inverted,V,audio/item30_wh_fronted_inverted.wav,2.375
@@ -239,43 +239,83 @@ item_id,text,condition_id,grammaticality,audio_file,duration
 30,Did she get up during the night to no good?,aux_fronted,G,audio/item30_aux_fronted.wav,2.55
 30,Did she get up during no good to the night?,aux_fronted_inverted,V,audio/item30_aux_fronted_inverted.wav,2.5
 30,Did she get up to the night during no good?,aux_inverted,V,audio/item30_aux_inverted.wav,2.55
-31,What did she complain about at work?,wh,,audio/item31_wh.wav,2.325
-31,What did she complain at work about?,wh_fronted,,audio/item31_wh_fronted.wav,2.3
-31,What did she complain about work at?,wh_fronted_inverted,,audio/item31_wh_fronted_inverted.wav,2.35
-31,What did she complain at about work?,wh_inverted,,audio/item31_wh_inverted.wav,2.5
-31,Did she complain about her salary at work?,aux,,audio/item31_aux.wav,2.875
-31,Did she complain at work about her salary?,aux_fronted,,audio/item31_aux_fronted.wav,2.775
-31,Did she complain about work at her salary?,aux_fronted_inverted,,audio/item31_aux_fronted_inverted.wav,2.825
-31,Did she complain at her salary about work?,aux_inverted,,audio/item31_aux_inverted.wav,2.875
-32,What did they agree on in the meeting?,wh,,audio/item32_wh.wav,2.225
-32,What did they agree in the meeting on?,wh_fronted,,audio/item32_wh_fronted.wav,2.25
-32,What did they agree on the meeting in?,wh_fronted_inverted,,audio/item32_wh_fronted_inverted.wav,2.35
-32,What did they agree in on the meeting?,wh_inverted,,audio/item32_wh_inverted.wav,2.175
-32,Did they agree on a price in the meeting?,aux,,audio/item32_aux.wav,2.475
-32,Did they agree in the meeting on a price?,aux_fronted,,audio/item32_aux_fronted.wav,2.425
-32,Did they agree on the meeting in a price?,aux_fronted_inverted,,audio/item32_aux_fronted_inverted.wav,2.475
-32,Did they agree in a price on the meeting?,aux_inverted,,audio/item32_aux_inverted.wav,2.55
-33,Who was she staring at through the window?,wh,,audio/item33_wh.wav,2.525
-33,Who was she staring through the window at?,wh_fronted,,audio/item33_wh_fronted.wav,2.5
-33,Who was she staring at the window through?,wh_fronted_inverted,,audio/item33_wh_fronted_inverted.wav,2.425
-33,Who was she staring through at the window?,wh_inverted,,audio/item33_wh_inverted.wav,2.425
-33,Was she staring at the gardener through the window?,aux,,audio/item33_aux.wav,2.85
-33,Was she staring through the window at the gardener?,aux_fronted,,audio/item33_aux_fronted.wav,2.925
-33,Was she staring at the window through the gardener?,aux_fronted_inverted,,audio/item33_aux_fronted_inverted.wav,2.875
-33,Was she staring through the gardener at the window?,aux_inverted,,audio/item33_aux_inverted.wav,2.925
-34,What did he object to at the hearing?,wh,,audio/item34_wh.wav,2.2
-34,What did he object at the hearing to?,wh_fronted,,audio/item34_wh_fronted.wav,2.35
-34,What did he object to the hearing at?,wh_fronted_inverted,,audio/item34_wh_fronted_inverted.wav,2.275
-34,What did he object at to the hearing?,wh_inverted,,audio/item34_wh_inverted.wav,2.25
-34,Did he object to the proposal at the hearing?,aux,,audio/item34_aux.wav,2.8
-34,Did he object at the hearing to the proposal?,aux_fronted,,audio/item34_aux_fronted.wav,2.85
-34,Did he object to the hearing at the proposal?,aux_fronted_inverted,,audio/item34_aux_fronted_inverted.wav,2.825
-34,Did he object at the proposal to the hearing?,aux_inverted,,audio/item34_aux_inverted.wav,2.85
-35,Who did the director disagree with about the budget?,wh,,audio/item35_wh.wav,3.4
-35,Who did the director disagree about the budget with?,wh_fronted,,audio/item35_wh_fronted.wav,3.425
-35,Who did the director disagree with the budget about?,wh_fronted_inverted,,audio/item35_wh_fronted_inverted.wav,3.4
-35,Who did the director disagree about with the budget?,wh_inverted,,audio/item35_wh_inverted.wav,3.425
-35,Did the director disagree with the producer about the budget?,aux,,audio/item35_aux.wav,3.875
-35,Did the director disagree about the budget with the producer?,aux_fronted,,audio/item35_aux_fronted.wav,3.9
-35,Did the director disagree with the budget about the producer?,aux_fronted_inverted,,audio/item35_aux_fronted_inverted.wav,3.95
-35,Did the director disagree about the producer with the budget?,aux_inverted,,audio/item35_aux_inverted.wav,3.85
+31,What did she complain about at work?,wh,G,audio/item31_wh.wav,2.325
+31,What did she complain at work about?,wh_fronted,G,audio/item31_wh_fronted.wav,2.3
+31,What did she complain at about work?,wh_fronted_inverted,V,audio/item31_wh_fronted_inverted.wav,2.5
+31,What did she complain about work at?,wh_inverted,V,audio/item31_wh_inverted.wav,2.35
+31,Did she complain about her salary at work?,aux,G,audio/item31_aux.wav,2.875
+31,Did she complain at work about her salary?,aux_fronted,G,audio/item31_aux_fronted.wav,2.775
+31,Did she complain at her salary about work?,aux_fronted_inverted,V,audio/item31_aux_fronted_inverted.wav,2.875
+31,Did she complain about work at her salary?,aux_inverted,V,audio/item31_aux_inverted.wav,2.825
+32,What did they agree on in the meeting?,wh,G,audio/item32_wh.wav,2.225
+32,What did they agree in the meeting on?,wh_fronted,G,audio/item32_wh_fronted.wav,2.25
+32,What did they agree in on the meeting?,wh_fronted_inverted,V,audio/item32_wh_fronted_inverted.wav,2.175
+32,What did they agree on the meeting in?,wh_inverted,V,audio/item32_wh_inverted.wav,2.35
+32,Did they agree on a sum in the meeting?,aux,G,audio/item32_aux.wav,2.425
+32,Did they agree in the meeting on a sum?,aux_fronted,G,audio/item32_aux_fronted.wav,2.375
+32,Did they agree in a sum on the meeting?,aux_fronted_inverted,V,audio/item32_aux_fronted_inverted.wav,2.45
+32,Did they agree on the meeting in a sum?,aux_inverted,V,audio/item32_aux_inverted.wav,2.4
+33,Who was she staring at in the hall?,wh,G,audio/item33_wh.wav,2.3
+33,Who was she staring in the hall at?,wh_fronted,G,audio/item33_wh_fronted.wav,2.2
+33,Who was she staring in at the hall?,wh_fronted_inverted,V,audio/item33_wh_fronted_inverted.wav,2.25
+33,Who was she staring at the hall in?,wh_inverted,V,audio/item33_wh_inverted.wav,2.35
+33,Was she staring at the gardener in the hall?,aux,G,audio/item33_aux.wav,2.55
+33,Was she staring in the hall at the gardener?,aux_fronted,G,audio/item33_aux_fronted.wav,2.575
+33,Was she staring in the gardener at the hall?,aux_fronted_inverted,V,audio/item33_aux_fronted_inverted.wav,2.55
+33,Was she staring at the hall in the gardener?,aux_inverted,V,audio/item33_aux_inverted.wav,2.575
+34,What did he object to at the hearing?,wh,G,audio/item34_wh.wav,2.2
+34,What did he object at the hearing to?,wh_fronted,G,audio/item34_wh_fronted.wav,2.35
+34,What did he object at to the hearing?,wh_fronted_inverted,V,audio/item34_wh_fronted_inverted.wav,2.25
+34,What did he object to the hearing at?,wh_inverted,V,audio/item34_wh_inverted.wav,2.275
+34,Did he object to the proposal at the hearing?,aux,G,audio/item34_aux.wav,2.8
+34,Did he object at the hearing to the proposal?,aux_fronted,G,audio/item34_aux_fronted.wav,2.85
+34,Did he object at the proposal to the hearing?,aux_fronted_inverted,V,audio/item34_aux_fronted_inverted.wav,2.85
+34,Did he object to the hearing at the proposal?,aux_inverted,V,audio/item34_aux_inverted.wav,2.825
+35,Who did the director disagree with about the budget?,wh,G,audio/item35_wh.wav,3.4
+35,Who did the director disagree about the budget with?,wh_fronted,G,audio/item35_wh_fronted.wav,3.425
+35,Who did the director disagree about with the budget?,wh_fronted_inverted,V,audio/item35_wh_fronted_inverted.wav,3.425
+35,Who did the director disagree with the budget about?,wh_inverted,V,audio/item35_wh_inverted.wav,3.4
+35,Did the director disagree with me about the budget?,aux,G,audio/item35_aux.wav,3.375
+35,Did the director disagree about the budget with me?,aux_fronted,G,audio/item35_aux_fronted.wav,3.375
+35,Did the director disagree about me with the budget?,aux_fronted_inverted,V,audio/item35_aux_fronted_inverted.wav,3.375
+35,Did the director disagree with the budget about me?,aux_inverted,V,audio/item35_aux_inverted.wav,3.375
+36,Who did he hang out with at home?,wh,G,audio/item36_wh.wav,2.15
+36,Who did he hang out at home with?,wh_fronted,G,audio/item36_wh_fronted.wav,2.15
+36,Who did he hang out at with home?,wh_fronted_inverted,V,audio/item36_wh_fronted_inverted.wav,2.25
+36,Who did he hang out with home at?,wh_inverted,V,audio/item36_wh_inverted.wav,2.1
+36,Did he hang out with you at home?,aux,G,audio/item36_aux.wav,2.175
+36,Did he hang out at home with you?,aux_fronted,G,audio/item36_aux_fronted.wav,2.05
+36,Did he hang out at you with home?,aux_fronted_inverted,V,audio/item36_aux_fronted_inverted.wav,2.15
+36,Did he hang out with home at you?,aux_inverted,V,audio/item36_aux_inverted.wav,2.15
+37,Who did you reach out to regarding the scholarship?,wh,G,audio/item37_wh.wav,3.0
+37,Who did you reach out regarding the scholarship to?,wh_fronted,G,audio/item37_wh_fronted.wav,3.075
+37,Who did you reach out regarding to the scholarship?,wh_fronted_inverted,V,audio/item37_wh_fronted_inverted.wav,2.95
+37,Who did you reach out to the scholarship regarding?,wh_inverted,V,audio/item37_wh_inverted.wav,3.0
+37,Did you reach out to him regarding the scholarship?,aux,G,audio/item37_aux.wav,3.15
+37,Did you reach out regarding the scholarship to him?,aux_fronted,G,audio/item37_aux_fronted.wav,3.175
+37,Did you reach out regarding him to the scholarship?,aux_fronted_inverted,V,audio/item37_aux_fronted_inverted.wav,2.95
+37,Did you reach out to the scholarship regarding him?,aux_inverted,V,audio/item37_aux_inverted.wav,3.05
+38,Who did she check in with during the flight?,wh,G,audio/item38_wh.wav,2.55
+38,Who did she check in during the flight with?,wh_fronted,G,audio/item38_wh_fronted.wav,2.525
+38,Who did she check in during with the flight?,wh_fronted_inverted,V,audio/item38_wh_fronted_inverted.wav,2.6
+38,Who did she check in with the flight during?,wh_inverted,V,audio/item38_wh_inverted.wav,2.5
+38,Did she check in with the stewardess during the flight?,aux,G,audio/item38_aux.wav,3.025
+38,Did she check in during the flight with the stewardess?,aux_fronted,G,audio/item38_aux_fronted.wav,2.925
+38,Did she check in during the stewardess with the flight?,aux_fronted_inverted,V,audio/item38_aux_fronted_inverted.wav,2.925
+38,Did she check in with the flight during the stewardess?,aux_inverted,V,audio/item38_aux_inverted.wav,3.05
+39,What did you run away from in the forest?,wh,G,audio/item39_wh.wav,2.55
+39,What did you run away in the forest from?,wh_fronted,G,audio/item39_wh_fronted.wav,2.575
+39,What did you run away in from the forest?,wh_fronted_inverted,V,audio/item39_wh_fronted_inverted.wav,2.575
+39,What did you run away from the forest in?,wh_inverted,V,audio/item39_wh_inverted.wav,2.625
+39,Did you run away from a bat in the forest?,aux,G,audio/item39_aux.wav,2.8
+39,Did you run away in the forest from a bat?,aux_fronted,G,audio/item39_aux_fronted.wav,2.725
+39,Did you run away in a bat from the forest?,aux_fronted_inverted,V,audio/item39_aux_fronted_inverted.wav,2.875
+39,Did you run away from the forest in a bat?,aux_inverted,V,audio/item39_aux_inverted.wav,2.725
+40,Who did you go out with in college?,wh,G,audio/item40_wh.wav,2.3
+40,Who did you go out in college with?,wh_fronted,G,audio/item40_wh_fronted.wav,2.325
+40,Who did you go out in with college?,wh_fronted_inverted,V,audio/item40_wh_fronted_inverted.wav,2.275
+40,Who did you go out with college in?,wh_inverted,V,audio/item40_wh_inverted.wav,2.3
+40,Did you go out with the popular guy in college?,aux,G,audio/item40_aux.wav,3.025
+40,Did you go out in college with the popular guy?,aux_fronted,G,audio/item40_aux_fronted.wav,3.1
+40,Did you go out in the popular guy with college?,aux_fronted_inverted,V,audio/item40_aux_fronted_inverted.wav,3.025
+40,Did you go out with college in the popular guy?,aux_inverted,V,audio/item40_aux_inverted.wav,2.925
