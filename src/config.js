@@ -6,17 +6,17 @@
  */
 export default {
   // Recorded in every data row as `Experiment`. Use a short, unique slug per experiment.
-  experimentName: "auditory_illusions",
+  experimentName: "auditory_illusions_pilot_406",
 
   // Completion code shown on the final screen. Must match completionUrl in magpie.config.js.
-  completionCode: "C1B0Y2VH", 
+  completionCode: "C1JQLT6Q", 
 
   // Which list to use when the URL has no ?LIST_ID=N parameter.
   // "random" picks uniformly among materials/lists/list_*.csv; a number picks that list.
   defaultList: "random",
 
   // Number of items from materials/practice.csv to show before the main trials (0 = none).
-  nPractice: 4,
+  nPractice: 2,
 
   // Number of fillers (taken from the top of materials/fillers.csv) that are always shown
   // first, unshuffled, so participants warm up on easy sentences.
